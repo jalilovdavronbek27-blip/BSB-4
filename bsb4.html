@@ -259,6 +259,7 @@
       </div>
 
       <button class="order-btn" onclick="placeOrder()">BUYURTMA BERISH</button>
+
       <div class="order-status" id="orderStatus">
         <h3 id="statusTitle">Buyurtma tayyorlanyapti...</h3>
         <p id="statusDesc">Taxminiy kutish vaqti:</p>
@@ -349,6 +350,7 @@
       if (countdownInterval) {
         clearInterval(countdownInterval);
       }
+
       let timeLeft = 10 * 60;
 
       function updateTimer() {
